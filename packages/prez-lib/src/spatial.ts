@@ -424,7 +424,7 @@ export type PrezNodeGeometry = {
  * @param store optional store, to read named geometry nodes
  * @returns the geometries found, in predicate order, without duplicates
  */
-export function getNodeGeometries(node: PrezFocusNode, store?: RDFStore): PrezNodeGeometry[] {
+export function getNodeGeometries(node: PrezFocusNode, store?: Pick<RDFStore, "getObjects">): PrezNodeGeometry[] {
     const results: PrezNodeGeometry[] = [];
     const seen = new Set<string>();
     const add = (predicate: string, wkt: string) => {
