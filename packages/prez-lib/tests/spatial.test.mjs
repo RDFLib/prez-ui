@@ -238,6 +238,20 @@ test("features: picks useful columns for faults (skips GML, ids, constants and b
     }
 });
 
+test("features: a bedrock unit polygon (map code and colour columns, GML skipped, small bbox)", () => {
+    const page = readJson("ogc-units-page.json");
+    const cols = pickPropertyColumns(page.features);
+    assert.deepEqual(cols.slice(0, 2), ["bgs625k:hasColourRGB", "bgs625k:hasMapCode"]);
+    for (const skipped of ["@context", "rdf:type", "rdf:subject", "spatial:hasPointLocation", "terms:identifier"]) {
+        assert.ok(!cols.includes(skipped), `${skipped} should be skipped`);
+    }
+    assert.equal(getFeatureId(page.features[0], 0), "unit:bgsn_digmap20111213000012743_625k");
+    const [minX, minY, maxX, maxY] = featuresBbox(page.features);
+    assert.ok(minX < maxX && minY < maxY);
+    // a few hundred metres across: too small to see at country scale, which is why MapView draws such shapes as dots
+    assert.ok(maxX - minX < 0.01 && maxY - minY < 0.01);
+});
+
 test("features: prefers plain values over IRIs and respects the maximum", () => {
     const f = (i, extra = {}) => ({
         type: "Feature", id: `u:feature-${i}`, geometry: null,
