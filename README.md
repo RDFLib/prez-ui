@@ -5,6 +5,7 @@ Prez UI is the front end of [Prez](https://github.com/RDFLib/prez) - a linked da
 
 ## Contents
 - [Running Prez UI](#running-prez-ui)
+- [Spatial pages & maps](#spatial-pages--maps)
 - [Packages](#packages)
 - [License](#license)
 
@@ -27,6 +28,13 @@ See the included README in the starter template from the above command, or the [
 > - if you're enabling the SPARQL page, copy the `sparql.vue` page from the prez-ui source code into your template and install [`@triply/yasgui`](https://www.npmjs.com/package/@triply/yasgui)
 
 For other use cases, see the below packages that are available.
+
+## Spatial pages & maps
+Prez UI has pages for a dataset's [OGC API - Features](https://ogcapi.ogc.org/features/) endpoint (`/catalogs/:catalogId/collections/:datasetId/features/...`). They list the feature collections and show the features on a map and in a table. Object pages with a GeoSPARQL geometry (`geo:hasGeometry/geo:asWKT`) get a small map.
+
+The maps use an OpenStreetMap base map by default. The tile server, attribution and limits are set with `NUXT_PUBLIC_MAP_*` runtime variables, and `NUXT_PUBLIC_ENABLE_SPATIAL=false` turns the spatial pages off. Please read the [OpenStreetMap tile usage policy note](./docs/spatial.md#openstreetmap-tile-usage-policy) before using the default tiles for a busy site.
+
+See the [spatial documentation](./docs/spatial.md) for the pages, configuration and theming.
 
 ## Packages
 Prez UI is comprised of 4 NPM packages:

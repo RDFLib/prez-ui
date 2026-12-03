@@ -9,6 +9,7 @@
     - [Prez UI](#prez-ui)
 - [Testing](#testing)
     - [Type checking](#type-checking)
+    - [Unit tests](#unit-tests)
     - [Testing the template](#testing-the-template)
     - [Testing a theme against new versions/branches](#testing-a-theme-against-new-versionsbranches)
     - [Installing local packages](#installing-local-packages)
@@ -149,6 +150,17 @@ pnpm types
 ```
 
 The [Taskfile](/Taskfile.yaml) also contains these commands, as well as a "type check all" command.
+
+### Unit tests
+`prez-lib` has unit tests (Node's built-in test runner) for search, WKT parsing, OGC API - Features URLs and paging, which run against the built library:
+
+```bash
+cd packages/prez-lib
+pnpm build
+pnpm test
+```
+
+Test fixtures (Turtle and JSON responses) are in `packages/prez-lib/tests/fixtures`.
 
 ### Testing the template
 An important step for testing major changes is to ensure that the theming still works using the template.
