@@ -12,6 +12,7 @@ import ItemTable from "./components/ItemTable.vue";
 import ItemTableRow from "./components/ItemTableRow.vue";
 import Literal from "./components/Literal.vue";
 import Loading from "./components/Loading.vue";
+import MapView from "./components/MapView.vue";
 import Message from "./components/Message.vue";
 import Node from "./components/Node.vue";
 import NodeList from "./components/NodeList.vue";
@@ -23,6 +24,7 @@ import Term from "./components/Term.vue";
 import TermList from "./components/TermList.vue";
 
 export * from "./types";
+export * from "./utils/map";
 
 export {
     CopyButton,
@@ -38,6 +40,7 @@ export {
     ItemTableRow,
     Literal,
     Loading,
+    MapView,
     Message,
     Node,
     NodeList,

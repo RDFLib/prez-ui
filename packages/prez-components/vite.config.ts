@@ -15,7 +15,9 @@ export default defineConfig({
             fileName: "prez-components",
         },
         rollupOptions: {
-            external: ["vue", "vue-router"],
+            // leaflet stays external so MapView's dynamic import() remains a separate, lazily loaded chunk
+            // in the consuming app (inlineDynamicImports would otherwise evaluate it at import time, breaking SSR)
+            external: ["vue", "vue-router", "leaflet"],
             output: {
                 globals: {
                     vue: "Vue",

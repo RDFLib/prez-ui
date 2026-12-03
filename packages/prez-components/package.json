@@ -49,6 +49,7 @@
         "dagre": "^0.8.5",
         "dompurify": "^3.4.12",
         "echarts": "^6.1.0",
+        "leaflet": "^1.9.4",
         "lucide-vue-next": "^1.0.0",
         "marked": "^18.0.7",
         "mermaid": "^11.16.0",
@@ -63,6 +64,7 @@
     },
     "devDependencies": {
         "@types/dagre": "^0.7.54",
+        "@types/leaflet": "^1.9.23",
         "@types/node": "^26.1.2",
         "@vitejs/plugin-vue": "^6.0.8",
         "concurrently": "^10.0.4",

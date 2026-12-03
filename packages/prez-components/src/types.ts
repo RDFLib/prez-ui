@@ -1,5 +1,5 @@
 import { type HTMLAttributes, type Component } from "vue";
-import type { PrezTerm, PrezLiteral, PrezNodeList, PrezNode, PrezSearchResult, PrezLinkParent, PrezFocusNode, PrezProfileHeader, PrezDataTypes, PrezFacet, PrezFacetValue, PrezProfile } from "prez-lib";
+import type { PrezTerm, PrezLiteral, PrezNodeList, PrezNode, PrezSearchResult, PrezLinkParent, PrezFocusNode, PrezProfileHeader, PrezDataTypes, PrezFacet, PrezFacetValue, PrezProfile, GeoJSONFeature, BBox } from "prez-lib";
 
 import type { ButtonVariants } from "./components/ui/button";
 
@@ -297,3 +297,40 @@ export interface ProvenanceLink {
   value: number;
   edgeLabel: object;
 }
+
+/** Style overrides for a feature on a MapView (a subset of Leaflet's path options) */
+export interface MapFeatureStyle {
+    color?: string;
+    weight?: number;
+    opacity?: number;
+    fillColor?: string;
+    fillOpacity?: number;
+    /** point radius in pixels */
+    radius?: number;
+    dashArray?: string;
+}
+
+export interface MapViewProps {
+    /** GeoJSON features (lon/lat). Pass a new array to update; appended features are added without redrawing. */
+    features?: GeoJSONFeature[];
+    /** [minX, minY, maxX, maxY] to fit the view to; defaults to the features' extent */
+    bbox?: BBox | null;
+    /** the id of the feature to highlight (see getFeatureId in prez-lib) */
+    selectedId?: string | number | null;
+    /** tile URL template, default the OpenStreetMap standard tile layer */
+    tileUrl?: string;
+    /** tile attribution (HTML), default "© OpenStreetMap contributors" */
+    attribution?: string;
+    /** maximum zoom level, default 19 */
+    maxZoom?: number;
+    /** CSS height of the map, default 400px */
+    height?: string;
+    /** don't zoom to a feature when it is selected */
+    noZoomToSelected?: boolean;
+    /** the tooltip text for a feature; default its label property or id */
+    featureLabel?: (feature: GeoJSONFeature) => string | undefined;
+    /** per-feature style overrides */
+    featureStyle?: (feature: GeoJSONFeature) => MapFeatureStyle | undefined;
+    /** accessible name for the map region */
+    ariaLabel?: string;
+};
