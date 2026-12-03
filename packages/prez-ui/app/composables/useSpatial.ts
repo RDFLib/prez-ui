@@ -67,10 +67,13 @@ const resourceCache = new Map<string, { fetchedAt: number; data: unknown }>();
 /**
  * Fetches a resource whenever its key changes, caching results for 10 minutes.
  *
- * @param key a reactive cache key (usually the URL); null means "nothing to fetch"
+ * @param requestedKey a reactive cache key (usually the URL); null means "nothing to fetch"
  * @param fetcher fetches the resource for a key
  */
-export const useFeaturesResource = <T>(key: Ref<string | null>, fetcher: (key: string) => Promise<T>) => {
+export const useFeaturesResource = <T>(requestedKey: Ref<string | null>, fetcher: (key: string) => Promise<T>) => {
+    // nothing is fetched while the spatial pages are turned off
+    const { enabled } = useSpatialConfig();
+    const key = computed(() => enabled ? requestedKey.value : null);
     const data = shallowRef<T | undefined>(undefined);
     const status = ref<FetchStatus>('idle');
     const error = ref<string | undefined>(undefined);
@@ -138,10 +141,12 @@ export const useFeaturesBreadcrumb = (tail: ComputedRef<ItemBreadcrumbPart[]> | 
     const appConfig = useAppConfig();
     const { paths } = useFeaturesRoute();
     const apiEndpoint = useGetPrezAPIEndpoint();
+    const { enabled } = useSpatialConfig();
     const datasetParts = ref<ItemBreadcrumbPart[]>(pathParts(paths.value.dataset));
 
     watch(() => paths.value.dataset, async (datasetPath) => {
         datasetParts.value = pathParts(datasetPath);
+        if (!enabled) return;
         const key = apiEndpoint + datasetPath;
         if (!datasetParentsCache.has(key)) {
             datasetParentsCache.set(key, getItem(apiEndpoint, datasetPath).then(item =>
@@ -176,9 +181,12 @@ export const useFeaturesBreadcrumb = (tail: ComputedRef<ItemBreadcrumbPart[]> | 
  * Stops at `maxFeatures` so the browser stays usable, skips features already loaded, and stops if a page
  * brings nothing new (a server that ignores the paging parameter would otherwise loop forever).
  *
- * @param firstUrl the URL of the first page (see buildFeatureItemsUrl); null for nothing
+ * @param requestedUrl the URL of the first page (see buildFeatureItemsUrl); null for nothing
  */
-export const useFeatureItems = (firstUrl: Ref<string | null>, options: { pageSize: number; maxFeatures: number }) => {
+export const useFeatureItems = (requestedUrl: Ref<string | null>, options: { pageSize: number; maxFeatures: number }) => {
+    // nothing is fetched while the spatial pages are turned off
+    const { enabled } = useSpatialConfig();
+    const firstUrl = computed(() => enabled ? requestedUrl.value : null);
     const features = shallowRef<GeoJSONFeature[]>([]);
     const status = ref<FetchStatus>('idle');
     const error = ref<string | undefined>(undefined);
