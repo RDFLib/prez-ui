@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "id": "bgs625k:Fault",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fault:bgsn_digmap20111213000010001_625k",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.537218,
+            56.955798
+          ],
+          [
+            -5.537157,
+            56.959545
+          ],
+          [
+            -5.537511,
+            56.963281
+          ],
+          [
+            -5.537688,
+            56.965146
+          ]
+        ]
+      },
+      "properties": {
+        "terms:identifier": "http://data.bgs.ac.uk/id/625KGeologyMap/Fault/bgsn_digmap20111213000010001_625k",
+        "rdfschema:isDefinedBy": "http://data.bgs.ac.uk/ref/625KGeologyMap/Fault",
+        "core:inScheme": "http://data.bgs.ac.uk/ref/625KGeologyMap/Fault",
+        "terms:description": "Thrust Fault; barbs on hanging wall side",
+        "rdf:subject": "http://data.bgs.ac.uk/id/625KGeologyMap/Fault/bgsn_digmap20111213000010001_625k",
+        "rdf:type": [
+          "http://www.w3.org/2004/02/skos/core#Concept"
+        ],
+        "@context": {
+          "spatial": "http://data.bgs.ac.uk/ref/Spatial/",
+          "terms": "http://purl.org/dc/terms/",
+          "rdfschema": "http://www.w3.org/2000/01/rdf-schema#",
+          "core": "http://www.w3.org/2004/02/skos/core#",
+          "@vocab": "https://purl.org/geojson/vocab#"
+        },
+        "spatial:hasPointLocation": {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral",
+          "value": "<gml:Point srsName='EPSG:27700'><gml:pos srsDimension='2'>179037.426 783916.4135</gml:pos></gml:Point>"
+        },
+        "rdfschema:label": "Thrust fault"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fault:bgsn_digmap20111213000010002_625k",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.588701,
+            56.913457
+          ],
+          [
+            -5.587046,
+            56.914365
+          ],
+          [
+            -5.587694,
+            56.917635
+          ],
+          [
+            -5.587203,
+            56.919476
+          ]
+        ]
+      },
+      "properties": {
+        "terms:identifier": "http://data.bgs.ac.uk/id/625KGeologyMap/Fault/bgsn_digmap20111213000010002_625k",
+        "rdfschema:isDefinedBy": "http://data.bgs.ac.uk/ref/625KGeologyMap/Fault",
+        "core:inScheme": "http://data.bgs.ac.uk/ref/625KGeologyMap/Fault",
+        "terms:description": "Thrust Fault; barbs on hanging wall side",
+        "rdf:subject": "http://data.bgs.ac.uk/id/625KGeologyMap/Fault/bgsn_digmap20111213000010002_625k",
+        "rdf:type": [
+          "http://www.w3.org/2004/02/skos/core#Concept"
+        ],
+        "@context": {
+          "terms": "http://purl.org/dc/terms/",
+          "spatial": "http://data.bgs.ac.uk/ref/Spatial/",
+          "rdfschema": "http://www.w3.org/2000/01/rdf-schema#",
+          "core": "http://www.w3.org/2004/02/skos/core#",
+          "@vocab": "https://purl.org/geojson/vocab#"
+        },
+        "spatial:hasPointLocation": {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral",
+          "value": "<gml:Point srsName='EPSG:27700'><gml:pos srsDimension='2'>179037.426 783916.4135</gml:pos></gml:Point>"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fault:bgsn_digmap20111213000010000_625k",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.771621,
+            56.698205
+          ],
+          [
+            -5.770572,
+            56.693398
+          ],
+          [
+            -5.769524,
+            56.688591
+          ],
+          [
+            -5.770092,
+            56.685764
+          ]
+        ]
+      },
+      "properties": {
+        "rdfschema:isDefinedBy": "http://data.bgs.ac.uk/ref/625KGeologyMap/Fault",
+        "terms:identifier": "http://data.bgs.ac.uk/id/625KGeologyMap/Fault/bgsn_digmap20111213000010000_625k",
+        "core:inScheme": "http://data.bgs.ac.uk/ref/625KGeologyMap/Fault",
+        "terms:description": "Fault at rockhead",
+        "rdf:subject": "http://data.bgs.ac.uk/id/625KGeologyMap/Fault/bgsn_digmap20111213000010000_625k",
+        "rdf:type": [
+          "http://www.w3.org/2004/02/skos/core#Concept"
+        ],
+        "@context": {
+          "spatial": "http://data.bgs.ac.uk/ref/Spatial/",
+          "rdfschema": "http://www.w3.org/2000/01/rdf-schema#",
+          "terms": "http://purl.org/dc/terms/",
+          "core": "http://www.w3.org/2004/02/skos/core#",
+          "@vocab": "https://purl.org/geojson/vocab#"
+        },
+        "spatial:hasPointLocation": {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral",
+          "value": "<gml:Point srsName='EPSG:27700'><gml:pos srsDimension='2'>179037.426 783916.4135</gml:pos></gml:Point>"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "href": "https://data.bgs.ac.uk/catalogs/ref:BGSVocabularies/collections/ref:625KGeologyMap/features/collections/bgs625k:Fault/items?limit=3&_mediatype=application%2Fgeo%2Bjson",
+      "rel": "self",
+      "type": "application/geo+json",
+      "title": "this document"
+    },
+    {
+      "href": "https://data.bgs.ac.uk/catalogs/ref:BGSVocabularies/collections/ref:625KGeologyMap/features/collections/bgs625k:Fault/items?limit=3&_mediatype=text%2Fturtle",
+      "rel": "alternate",
+      "type": "text/turtle",
+      "title": "this document"
+    }
+  ],
+  "timeStamp": "2026-12-04T03:38:28+10:00",
+  "numberReturned": 3
+}

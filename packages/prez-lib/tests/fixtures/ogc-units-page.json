@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "unit:bgsn_digmap20111213000012743_625k",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.959336,
+              54.874317
+            ],
+            [
+              -3.960267,
+              54.874302
+            ],
+            [
+              -3.962463,
+              54.874715
+            ],
+            [
+              -3.962489,
+              54.875253
+            ],
+            [
+              -3.963055,
+              54.875692
+            ],
+            [
+              -3.96307,
+              54.876005
+            ],
+            [
+              -3.960249,
+              54.875513
+            ],
+            [
+              -3.959336,
+              54.874317
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bgs625k:hasRank": "http://data.bgs.ac.uk/id/625KGeologyMap/Rank/INTRUSION",
+        "core:inScheme": "http://data.bgs.ac.uk/ref/625KGeologyMap/Unit",
+        "terms:identifier": "http://data.bgs.ac.uk/id/625KGeologyMap/Unit/bgsn_digmap20111213000012743_625k",
+        "lexicon:hasYoungestAge": "http://data.bgs.ac.uk/id/Geochronology/Division/DL",
+        "bgs625k:hasLexicon": "http://data.bgs.ac.uk/id/Lexicon/NamedRockUnit/UISD",
+        "bgs625k:hasColourRGB": "84,201,84",
+        "rdfschema:isDefinedBy": "http://data.bgs.ac.uk/ref/625KGeologyMap/Unit",
+        "lexicon:hasOldestAge": "http://data.bgs.ac.uk/id/Geochronology/Division/SU",
+        "bgs625k:hasMapCode": "SD",
+        "bgs625k:hasEarthMaterialClass": "http://data.bgs.ac.uk/id/EarthMaterialClass/RockName/MFIR",
+        "rdf:subject": "http://data.bgs.ac.uk/id/625KGeologyMap/Unit/bgsn_digmap20111213000012743_625k",
+        "rdf:type": [
+          "http://www.w3.org/2004/02/skos/core#Concept"
+        ],
+        "@context": {
+          "bgs625k": "http://data.bgs.ac.uk/ref/625KGeologyMap/",
+          "core": "http://www.w3.org/2004/02/skos/core#",
+          "spatial": "http://data.bgs.ac.uk/ref/Spatial/",
+          "terms": "http://purl.org/dc/terms/",
+          "lexicon": "http://data.bgs.ac.uk/ref/Lexicon/",
+          "rdfschema": "http://www.w3.org/2000/01/rdf-schema#",
+          "@vocab": "https://purl.org/geojson/vocab#"
+        },
+        "spatial:hasPointLocation": {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral",
+          "value": "<gml:Point srsName='EPSG:27700'><gml:pos srsDimension='2'>179037.426 783916.4135</gml:pos></gml:Point>"
+        }
+      }
+    }
+  ],
+  "numberReturned": 1
+}
