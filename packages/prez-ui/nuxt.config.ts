@@ -34,7 +34,14 @@ export default defineNuxtConfig({
             prezAllowApiEndpointChange: false,
             prezAutoDetectMarkdown: false,
             prezAutoDetectHtml: false,
-            prezProvenancePathMaxLength: 5
+            prezProvenancePathMaxLength: 5,
+            // spatial pages & maps (OGC API - Features), see docs/spatial.md
+            enableSpatial: true,
+            mapTileUrl: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            mapTileAttribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors',
+            mapMaxZoom: 19,
+            mapFeaturesPageSize: 500,
+            mapMaxFeatures: 5000
         }
     },
     vite: {
