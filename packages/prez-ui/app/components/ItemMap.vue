@@ -43,7 +43,7 @@ function featureStyle(feature: GeoJSONFeature): MapFeatureStyle | undefined {
 </script>
 
 <template>
-    <div v-if="features.length || problems.length" class="item-map">
+    <div v-if="features.length || problems.length" class="item-map w-full max-w-3xl">
         <MapView
             v-if="features.length"
             :features="features"

@@ -120,11 +120,11 @@ function columnTitle(key: string) {
                         @keydown.enter.prevent="emit('select', row.id)"
                         @keydown.space.prevent="emit('select', row.id)"
                     >
-                        <td class="p-2 align-top max-w-[16rem] break-all">
+                        <td class="p-2 align-top min-w-[12rem] max-w-[20rem] [overflow-wrap:anywhere]">
                             <NuxtLink v-if="props.featureLink?.(row.id)" :to="props.featureLink(row.id)!" class="text-link hover:underline" @click.stop>{{ row.id }}</NuxtLink>
                             <span v-else>{{ row.id }}</span>
                         </td>
-                        <td class="p-2 align-top">{{ row.label }}</td>
+                        <td class="p-2 align-top min-w-[8rem]">{{ row.label }}</td>
                         <td v-for="(cell, c) in row.cells" :key="c" class="p-2 align-top max-w-[14rem] truncate" :title="cell.title">{{ cell.text }}</td>
                     </tr>
                     <tr v-if="pageRows.length === 0">
