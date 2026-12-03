@@ -17,7 +17,8 @@ export default defineAppConfig({
         'items': 'Items',
         'profiles': 'Profiles',
         'collections': 'Collections',
-        'object': 'Object'
+        'object': 'Object',
+        'features': 'Features'
     } as Record<string, string>,
 
     breadcrumbPrepend: [

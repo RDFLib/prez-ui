@@ -1,0 +1,93 @@
+{
+  "links": [
+    {
+      "href": "https://data.bgs.ac.uk/catalogs/ref:BGSVocabularies/collections/ref:625KGeologyMap/features/collections?_mediatype=application%2Fjson",
+      "rel": "self",
+      "type": "application/json",
+      "title": "this document"
+    }
+  ],
+  "collections": [
+    {
+      "id": "bgs625k:Dyke",
+      "title": "Dykes",
+      "links": [
+        {
+          "href": "https://data.bgs.ac.uk/catalogs/ref:BGSVocabularies/collections/ref:625KGeologyMap/features/collections/bgs625k:Dyke/items?_mediatype=application%2Fgeo%2Bjson",
+          "rel": "items",
+          "type": "application/geo+json"
+        }
+      ],
+      "extent": {
+        "spatial": {
+          "bbox": [
+            [
+              -7.861517,
+              50.077907,
+              -0.603331,
+              60.684427
+            ]
+          ]
+        }
+      },
+      "itemType": "feature",
+      "crs": [
+        "http://www.opengis.net/def/crs/OGC/1.3/CRS84"
+      ]
+    },
+    {
+      "id": "bgs625k:Fault",
+      "title": "Faults",
+      "links": [
+        {
+          "href": "https://data.bgs.ac.uk/catalogs/ref:BGSVocabularies/collections/ref:625KGeologyMap/features/collections/bgs625k:Fault/items?_mediatype=application%2Fgeo%2Bjson",
+          "rel": "items",
+          "type": "application/geo+json"
+        }
+      ],
+      "extent": {
+        "spatial": {
+          "bbox": [
+            [
+              -8.097029,
+              49.967884,
+              0.781719,
+              60.836755
+            ]
+          ]
+        }
+      },
+      "itemType": "feature",
+      "crs": [
+        "http://www.opengis.net/def/crs/OGC/1.3/CRS84"
+      ]
+    },
+    {
+      "id": "bgs625k:Unit",
+      "title": "BGS 1:625 000 Digital Geological Map - Bedrock Units",
+      "links": [
+        {
+          "href": "https://data.bgs.ac.uk/catalogs/ref:BGSVocabularies/collections/ref:625KGeologyMap/features/collections/bgs625k:Unit/items?_mediatype=application%2Fgeo%2Bjson",
+          "rel": "items",
+          "type": "application/geo+json"
+        }
+      ],
+      "extent": {
+        "spatial": {
+          "bbox": [
+            [
+              -8.64837,
+              49.863814,
+              1.767563,
+              60.860981
+            ]
+          ]
+        }
+      },
+      "itemType": "feature",
+      "crs": [
+        "http://www.opengis.net/def/crs/OGC/1.3/CRS84"
+      ]
+    }
+  ]
+}

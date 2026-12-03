@@ -29,6 +29,9 @@ jobs:
       - name: Build prez-lib
         working-directory: packages/prez-lib
         run: pnpm build
+      - name: Test prez-lib
+        working-directory: packages/prez-lib
+        run: pnpm test
       - name: prez-components type check
         working-directory: packages/prez-components
         run: pnpm types

@@ -11,6 +11,7 @@ const { getPageUrl } = usePageInfo();
 const urlPath = ref(getPageUrl());
 const apiEndpoint = useGetPrezAPIEndpoint();
 const { status, error, data } = useGetItem(apiEndpoint, urlPath);
+const spatial = useSpatialConfig();
 const isConceptScheme = computed(()=> data.value?.data.rdfTypes?.find(n=>n.value == SYSTEM_PREDICATES.skosConceptScheme));
 const isOntology = computed(()=> data.value?.data.rdfTypes?.find(n=>n.value == SYSTEM_PREDICATES.owlOntology));
 const isBBlock = computed(()=> {
@@ -125,6 +126,13 @@ const navigateToUri = (uri?: string) => {
                     <div class="mt-4 mb-12 overflow-auto">
                         <slot name="item-section" :data="data" :is-concept-scheme="isConceptScheme" :top-concepts-url="topConceptsUrl" :is-ontology="isOntology">
                             <slot name="item-top" :data="data" :is-concept-scheme="isConceptScheme" :top-concepts-url="topConceptsUrl" :is-ontology="isOntology"></slot>
+
+                            <slot name="item-spatial" :data="data">
+                                <div v-if="spatial.enabled" class="item-spatial mb-6 flex flex-col gap-4 empty:hidden">
+                                    <DatasetFeaturesLink :term="data.data" />
+                                    <ItemMap :term="data.data" :store="data.store" />
+                                </div>
+                            </slot>
 
                             <div class="ontology-widget" v-if="isOntology">
                               <slot name="item-ontology-classes" :data="data" :is-concept-scheme="isConceptScheme" :is-ontology="isOntology">
