@@ -1,4 +1,4 @@
-import type {SPARQLResultsJSON} from "~/utils/types.ts";
+import type {SPARQLResultsJSON} from "./types";
 
 const runtimeConfig = useRuntimeConfig();
 const maxLength = runtimeConfig.public.prezProvenancePathMaxLength;
