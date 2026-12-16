@@ -22,7 +22,7 @@ const props = defineProps<{
 
 <template>
     <div class="flex flex-col gap-2 mt-4 pagination">
-        <Pagination v-if="props.totalItems > props.pagination.limit" v-slot="{ page }" :total="props.totalItems" :itemsPerPage="props.pagination.limit" :sibling-count="1" show-edges :page="props.pagination.page" class="paginator">
+        <Pagination v-if="props.totalItems > props.pagination.limit || !props.maxReached" v-slot="{ page }" :total="props.totalItems" :itemsPerPage="props.pagination.limit" :sibling-count="1" show-edges :page="props.pagination.page" class="paginator">
             <PaginationContent v-slot="{ items }" class="flex items-center gap-1 justify-center">
                 <PaginationFirst as-child>
                     <Button class="w-10 h-10 p-0" variant="outline" as-child>
@@ -31,7 +31,7 @@ const props = defineProps<{
                         </NuxtLink>
                     </Button>
                 </PaginationFirst>
-                <PaginationPrevious as-child>
+                <PaginationPrevious v-if="props.pagination.page > 1" as-child>
                     <Button class="w-10 h-10 p-0" variant="outline" as-child>
                         <NuxtLink :to="{...route, query: { ...route.query, page: (props.pagination.page - 1).toString() }}">
                             <ChevronLeft class="size-4" />
@@ -48,14 +48,14 @@ const props = defineProps<{
                     <PaginationEllipsis v-else :key="item.type" :index="index" />
                 </template>
 
-                <PaginationNext as-child :disabled="props.maxReached">
+                <PaginationNext v-if="!props.maxReached || props.pagination.page < Math.ceil(props.totalItems / props.pagination.limit)" as-child>
                     <Button class="w-10 h-10 p-0" variant="outline" as-child>
                         <NuxtLink :to="{...route, query: { ...route.query, page: (props.pagination.page + 1).toString() }}">
                             <ChevronRight class="size-4" />
                         </NuxtLink>
                     </Button>
                 </PaginationNext>
-                <PaginationLast as-child>
+                <PaginationLast v-if="props.maxReached && props.pagination.page < Math.ceil(props.totalItems / props.pagination.limit)" as-child>
                     <Button class="w-10 h-10 p-0" variant="outline" as-child>
                         <NuxtLink :to="{...route, query: { ...route.query, page: Math.ceil(props.totalItems / props.pagination.limit).toString() }}">
                             <ChevronsRight class="size-4" />

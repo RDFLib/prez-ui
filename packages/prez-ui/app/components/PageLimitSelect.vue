@@ -13,6 +13,7 @@ function limitChange(limit: string) {
         query: {
             ...route.query,
             limit: limit,
+            page: "1",
         }
     });
 }
