@@ -11,3 +11,8 @@ allowBuilds:
   prez-lib: true
   prez-ui: true
   vue-demi: true
+# published from this repo, so the template and lockfile can use a new release straight away
+minimumReleaseAgeExclude:
+  - prez-lib
+  - prez-components
+  - prez-ui

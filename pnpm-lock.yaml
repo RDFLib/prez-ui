@@ -53,8 +53,8 @@ importers:
         specifier: ^4.5.1
         version: 4.5.1(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7(supports-color@10.2.2)))(@oxc-project/types@0.142.0)(@types/node@26.1.2)(@vue/compiler-sfc@3.5.40)(db0@0.3.4)(esbuild@0.28.1)(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(magicast@0.5.4)(oxc-parser@0.140.0)(rollup-plugin-visualizer@7.0.1(rolldown@1.2.1)(rollup@4.62.4))(rollup@4.62.4)(srvx@0.11.22)(supports-color@10.2.2)(terser@5.49.0)(typescript@6.0.3)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))(vue-tsc@3.3.9(typescript@6.0.3))(yaml@2.9.0)
       prez-ui:
-        specifier: ^4.3.3
-        version: 4.3.3(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(typescript@6.0.3)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))
+        specifier: ^4.3.4
+        version: 4.3.4(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(typescript@6.0.3)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))
       shadcn-nuxt:
         specifier: ^2.8.1
         version: 2.8.1(@emnapi/core@2.0.0-alpha.3)(@emnapi/runtime@2.0.0-alpha.3)(magicast@0.5.4)
@@ -3748,16 +3748,16 @@ packages:
     resolution: {integrity: sha512-X+vn9z8nOFZQlxOLmfJ0iKDdMD7jYTsTW12OAlCpdoE3Igik6L37pugIZi+N3usuyp5McfgKPWi12q3zvHLeGQ==}
     engines: {node: '>=20'}
 
-  prez-components@4.3.3:
-    resolution: {integrity: sha512-2MqACdF+3gSTUwdneXneLiSq13hK8VqbBmjOdT/BWVvSHlu6G9TF86Eh60UI3/UXvaM+sByvdtXAETX7Jke0qw==}
+  prez-components@4.3.4:
+    resolution: {integrity: sha512-/MwMzsZ5dp9dlMFsvpE0e2Odf8XuX0KY0upEVCAakztTS/DOkszeI23y2MBuzhGD/1xOlQ9/SCvYIV6D0Xg9Dg==}
     peerDependencies:
       vue: ^3.0.0
 
-  prez-lib@4.3.3:
-    resolution: {integrity: sha512-I/8mSiS4DKvsYXMLVA1IVl+CevSkZhoeJeVUYqw6uJ6RNKOYYAPHDBf0YVDdkyh4IsjzmLrwpdR1ar1Voeo2Dg==}
+  prez-lib@4.3.4:
+    resolution: {integrity: sha512-H0AqcF1U3BpFTXjAi3yU5tHlmEGPDPHLZn9xAMiQCWmVyeVacKyMIRy/pM5PjQrFKxBE3t7YlF0hgtcq/6R4bA==}
 
-  prez-ui@4.3.3:
-    resolution: {integrity: sha512-+bV5ELwYh7ob7WPCKF31RhyO6vxYieTMR5PzTIlL9pPt0PWloSWA6d0L6b4isAuuBK385REu8QZXjSrtT6gQMw==}
+  prez-ui@4.3.4:
+    resolution: {integrity: sha512-FybXnsxptp49u5tZysCnFnQfbc4wZvSeBL60kaTIMIjxIeX9tBEOOaFeIkpfbsAnYh221iNrCi0Imbjjyem2Yw==}
 
   process-nextick-args@2.0.1:
     resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
@@ -8705,7 +8705,7 @@ snapshots:
 
   pretty-bytes@7.1.1: {}
 
-  prez-components@4.3.3(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3)):
+  prez-components@4.3.4(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))
       '@tanstack/vue-table': 8.21.3(vue@3.5.47(typescript@6.0.3))
@@ -8718,7 +8718,7 @@ snapshots:
       lucide-vue-next: 1.0.0(vue@3.5.47(typescript@6.0.3))
       marked: 18.0.7
       mermaid: 11.16.0
-      prez-lib: 4.3.3
+      prez-lib: 4.3.4
       reka-ui: 2.10.1(vue@3.5.47(typescript@6.0.3))
       tailwind-merge: 3.6.0
       tailwindcss: 4.3.3
@@ -8744,11 +8744,11 @@ snapshots:
       - vite
       - webpack
 
-  prez-lib@4.3.3:
+  prez-lib@4.3.4:
     dependencies:
       n3: 2.1.1
 
-  prez-ui@4.3.3(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(typescript@6.0.3)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0)):
+  prez-ui@4.3.4(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(typescript@6.0.3)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0)):
     dependencies:
       '@tailwindcss/vite': 4.3.3(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))
       '@vueuse/core': 14.4.0(vue@3.5.47(typescript@6.0.3))
@@ -8758,8 +8758,8 @@ snapshots:
       lucide-vue-next: 1.0.0(vue@3.5.47(typescript@6.0.3))
       marked: 18.0.7
       mermaid: 11.16.0
-      prez-components: 4.3.3(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3))
-      prez-lib: 4.3.3
+      prez-components: 4.3.4(@vue/compiler-sfc@3.5.40)(d3-force@3.0.0)(esbuild@0.28.1)(rolldown@1.2.1)(rollup@4.62.4)(vite@8.2.0(@types/node@26.1.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.49.0)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3))
+      prez-lib: 4.3.4
       reka-ui: 2.10.1(vue@3.5.47(typescript@6.0.3))
       tailwind-merge: 3.6.0
       tailwindcss: 4.3.3
